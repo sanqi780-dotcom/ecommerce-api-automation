@@ -1,0 +1,64 @@
+name: Shop regression
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  sqlite:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m ruff check . && python -m ruff format --check .
+      - run: python -m pytest -q --junitxml=out/sqlite.xml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sqlite-junit
+          path: out/sqlite.xml
+  mysql:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    services:
+      mysql:
+        image: mysql:8.0
+        env:
+          MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+          MYSQL_DATABASE: shop_test
+          MYSQL_USER: shop_runner
+          MYSQL_PASSWORD: isolated_ci_only
+        ports:
+          - 3306/tcp
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1"
+          --health-interval=5s --health-timeout=5s --health-retries=24
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Verify orders and stock on MySQL
+        env:
+          SHOP_MYSQL_PORT: ${{ job.services.mysql.ports[3306] }}
+          SHOP_MYSQL_PASSWORD: isolated_ci_only
+          SHOP_ROUNDS: "30"
+        run: python -m pytest -q --junitxml=out/mysql.xml --alluredir=out/allure-results
+      - name: Build standalone Allure report
+        if: always()
+        run: npx --yes allure-commandline@2.34.1 generate out/allure-results --single-file -o out/html
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: mysql-allure
+          path: out/
+          retention-days: 14

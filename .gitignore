@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated test results and private environments
+out/
+.shop-venv/
+*.db*
+.idea/
+.vscode/

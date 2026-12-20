@@ -1,0 +1,272 @@
+[
+  {
+    "round": 1,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 2,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 3,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 4,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 5,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 6,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 7,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 8,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 9,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 10,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 11,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 12,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 13,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 14,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 15,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 16,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 17,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 18,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 19,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 20,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 21,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 22,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 23,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 24,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 25,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 26,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 27,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 28,
+    "http": [
+      409,
+      201
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 29,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  },
+  {
+    "round": 30,
+    "http": [
+      201,
+      409
+    ],
+    "available_after_order": 0,
+    "available_after_cancel": 1
+  }
+]
